@@ -1,7 +1,8 @@
 [[repos]]
-repo = "local"
+repo = "https://github.com/hebstr/dotfiles"
+rev = "v0.1.0"
 hooks = [
-  { id = "prose-lint", name = "prose lint (.md/.qmd)", entry = "prose-lint", language = "system", files = '\.(md|qmd)$', exclude = '^(LICENSE\.md|tests/testthat/_snaps/)' },
+  { id = "prose-lint", exclude = '^(LICENSE\.md|tests/testthat/_snaps/)' },
 ]
 
 [[repos]]

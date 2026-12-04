@@ -16,4 +16,4 @@ jobs:
 
       - uses: j178/prek-action@4e14d07f9231acabce116ccfca13b13dd9755ece # v3.0.0
         with:
-          extra-args: --all-files --skip prose-lint
+          extra-args: --all-files
